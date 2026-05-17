@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Gamaelle 🎂</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="initial-screen">
+        <button class="btn-surprise" onclick="startCelebration()">Surprise 🎁</button>
+    </div>
+
+    <div id="main-content" class="container hidden">
+        <div class="profile-frame">
+            <img src="IMG-20260121-WA0119.jpg" alt="Gamaelle">
+        </div>
+
+        <p class="title-hbd">Joyeux Anniversaire 🎉</p>
+        <h1 class="special-name">Gamaelle</h1>
+
+    <div class="message-box">
+        Joyeux anniversaire ma très chère amie 🎉💖<br>
+        Aujourd’hui c’est ta journée 😊✨ Je te souhaite plein de bonheur, de santé et de succès dans <br>
+        tout ce que tu fais 🙏🏽💫 Merci pour ton amitié sincère, ton soutien et tous les bons moments qu’on partage 💕<br>
+        Que cette nouvelle année de ta vie t’apporte de belles surprises, de la joie et beaucoup de paix <br>
+        🥰🌸 Reste toujours comme tu es, une personne incroyable 💖
+        Profite bien de ta journée 🎂🎁🥳 
+    </div>
+
+    <div class="footer-sig">Love You ❤️</div>
+
+     <script>
+        function startCelebration() {
+            document.getElementById('initial-screen').style.display = 'none';
+            document.getElementById('main-content').classList.remove('hidden');
+
+            // Konfeti de koulè: Lò ak Blan
+            var end = Date.now() + (7 * 1000);
+            var colors = ['#D4AF37', '#ffffff', '#FFDF00'];
+
+            (function frame() {
+              confetti({ particleCount: 2, angle: 60, spread: 55, origin: { x: 0 }, colors: colors });
+              confetti({ particleCount: 2, angle: 120, spread: 55, origin: { x: 1 }, colors: colors });
+              if (Date.now() < end) { requestAnimationFrame(frame); }
+            }());
+        }
+    </script>
+</body>
+</html>
